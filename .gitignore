@@ -1,5 +1,24 @@
-# Object file
-*.o
+# Dataset berukuran besar
+data/*.jsonl
 
-# Ada Library Information
-*.ali
+# Output lokal
+output/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoint
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment dan secret
+.env
+.env.*
+!.env.example
