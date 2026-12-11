@@ -1,0 +1,49 @@
+D:\KULIAH\UAS-Analisis-Big-Data>docker compose exec spark-master /opt/spark/bin/spark-submit --master spark://spark-master:7077 /opt/jobs/spark/quality_check.py
+=== MISSING VALUES ===
++----+------------+------+-----------+------+----+---------+-----+-------+-----------------+
+|asin|helpful_vote|images|parent_asin|rating|text|timestamp|title|user_id|verified_purchase|
++----+------------+------+-----------+------+----+---------+-----+-------+-----------------+
+|0   |0           |0     |0          |0     |0   |0        |0    |0      |0                |
++----+------------+------+-----------+------+----+---------+-----+-------+-----------------+
+
+=== NILAI MINIMUM DAN MAKSIMUM ===
++----------+----------+----------------+----------------+-------------+-------------+
+|rating_min|rating_max|helpful_vote_min|helpful_vote_max|timestamp_min|timestamp_max|
++----------+----------+----------------+----------------+-------------+-------------+
+|       1.0|       5.0|               0|            5704| 972311843000|1694536157016|
++----------+----------+----------------+----------------+-------------+-------------+
+
+=== DISTRIBUSI RATING ===
++------+-------------+
+|rating|jumlah_review|
++------+-------------+
+|   1.0|       250453|
+|   2.0|        79664|
+|   3.0|       104047|
+|   4.0|       208216|
+|   5.0|      1486225|
++------+-------------+
+
+=== DUPLIKASI DATA ===
+Total data: 2128605
+Data unik:  2105949
+Duplikasi:  22656
+=== DUPLIKASI BERDASARKAN IDENTITAS ===
++----------------------------+----------+-------------+-------------------------------+--------------------------------------------------------------------------------+-----+
+|                     user_id|      asin|    timestamp|                          title|                                                                            text|count|
++----------------------------+----------+-------------+-------------------------------+--------------------------------------------------------------------------------+-----+
+|AGBGK5JONOQ7OJEJJVOPZR4X2ZKA|B07P3H652K|1684166860442|Exactly what I was looking for!|                                          Easy set up and work great! Love them.|   11|
+|AFB32N5EIVER7YQSEYCOX3M46OEQ|B084D61MML|1644801292763|                  Loose fitting|                               It works but looser tolerances than the original.|   10|
+|AENHAAJGKM3ZZZIUS4TLQYB6XMQA|B07TGD2245|1578433946231|                perfect machine|                                                I want to say it is perfect !!!!|    9|
+|AGPD4DZYLFIVX36ISLH3VFCO36SQ|B076P93X7V|1525310195828|                     Four Stars|Great refrigerator at a great price. Free delivery and took the old refrigera...|    9|
+|AEIJV4O23Y5XAGGCOYQAVWNUBYLQ|B08KFL6B5P|1673267935055|                 mounting holes|                                            not drilled correctly has to redrill|    9|
+|AE2GBJRPP2FDUICP6SFR3N76OW5Q|B008YDSRZK|1424987727000|                     Five Stars|                                                              Original O.E. kit.|    8|
+|AHEVWFV3FKMI5FNS3SIGFPLQJYEA|B01N63XMK4|1483511227000|                     Five Stars|                                                                       Beautiful|    8|
+|AHZVLQRMSGA3A4MR3GDESRVTBTWQ|B0789FR9JK|1579801703837|               Effective filter|                                The filter does. A good job with the humidifier.|    8|
+|AGVAA24XJSIPO6ZLH2AEO3AC2D6A|B0052EDYFC|1631638817063|   Hey, it's easy and it works!|I used this to secure my dishwasher to a granite counter top. I had to trim a...|    8|
+|AHZVLQRMSGA3A4MR3GDESRVTBTWQ|B078TGXGPX|1548521636551|                    Works well.|                                It works great at keeping the humidity level up.|    8|
++----------------------------+----------+-------------+-------------------------------+--------------------------------------------------------------------------------+-----+
+only showing top 10 rows
+
+
+D:\KULIAH\UAS-Analisis-Big-Data>
