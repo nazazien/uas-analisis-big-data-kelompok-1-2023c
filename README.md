@@ -2,7 +2,7 @@
 
 ## Deskripsi Proyek
 
-Proyek ini merupakan implementasi Big Data untuk menganalisis kepuasan pelanggan dan mengidentifikasi indikasi permasalahan produk pada kategori Appliances berdasarkan dataset Amazon Reviews 2023.
+Proyek ini merupakan implementasi Big Data untuk menganalisis kepuasan pelanggan dan mengidentifikasi indikasi permasalahan produk pada kategori Appliances berdasarkan dataset Amazon Reviews.
 
 Pemrosesan data dilakukan menggunakan Hadoop dan Apache Spark dalam lingkungan Docker. Hadoop HDFS digunakan sebagai distributed storage, Hadoop MapReduce untuk pemrosesan WordCount, serta Apache Spark untuk data cleaning, preprocessing, analisis, dan penyimpanan hasil dalam format Parquet.
 
@@ -35,7 +35,7 @@ Kategori sentimen ditentukan dari rating: **Positive** (rating 4-5), **Neutral**
 
 ## Dataset
 
-Dataset yang digunakan adalah **Amazon Reviews 2023 - Appliances Category**.
+Dataset yang digunakan adalah **Amazon Reviews - Appliances Category**.
 
 Sumber dataset: https://amazon-reviews-2023.github.io/
 
