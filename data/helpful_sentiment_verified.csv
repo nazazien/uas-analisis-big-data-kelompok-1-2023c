@@ -1,0 +1,7 @@
+sentiment,verified_purchase,total_reviews,average_helpful_vote,total_helpful_vote
+Positive,false,53782,2.42,130166
+Positive,true,1623254,0.72,1164204
+Neutral,false,5782,3.71,21462
+Neutral,true,97181,1.03,100162
+Negative,false,27981,4.1,114793
+Negative,true,297969,1.43,425900

@@ -1,0 +1,11 @@
+rating,verified_purchase,total_reviews,average_helpful_vote,median_helpful_vote,total_helpful_vote
+1.0,false,22415,4.29,1,96230
+1.0,true,224788,1.57,0,353188
+2.0,false,5566,3.34,0,18563
+2.0,true,73181,0.99,0,72712
+3.0,false,5782,3.71,0,21462
+3.0,true,97181,1.03,0,100162
+4.0,false,10404,3.15,0,32807
+4.0,true,195698,1.06,0,207126
+5.0,false,43378,2.24,0,97359
+5.0,true,1427556,0.67,0,957078

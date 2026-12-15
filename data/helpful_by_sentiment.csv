@@ -1,0 +1,4 @@
+sentiment,total_reviews,average_helpful_vote,median_helpful_vote,total_helpful_vote,pct_reviews_with_votes
+Positive,1677036,0.77,0,1294370,15.56
+Neutral,102963,1.18,0,121624,28.01
+Negative,325950,1.66,0,540693,35.10
